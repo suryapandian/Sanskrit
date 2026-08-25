@@ -6,3 +6,4 @@
 - [snanam](./snanam.md)
 - [guru-ashtakam](./guru-ashtakam.md)
 - [soundarya-lahari](./soundarya-lahari.md)
+- [surrender](./surrender.md)
