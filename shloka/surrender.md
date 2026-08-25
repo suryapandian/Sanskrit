@@ -6,6 +6,8 @@ keywords: “surrender sanskrit, sharanagati, bhagavad gita 2.7, bhagavad gita 1
 
 # Surrender
 
+The more concious we are of life, the more we start to realise that a vast majority of life seems quiet out of control. We are limited in terms of knowledge on the ways of working of life and that surrendering is a healthy way to enjoy life!
+
 ## Bhagavad Gita 2.7 — “I am your student; guide me”
 
 ```
