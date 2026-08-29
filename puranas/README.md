@@ -35,3 +35,5 @@
 ---
 
 **Source:** [GitHub Repository](https://github.com/suryapandian/-)
+
+**Support the Author:** [![Sponsor](https://img.shields.io/badge/sponsor-❤️-ff69b4?style=flat)](https://github.com/sponsors/suryapandian)
