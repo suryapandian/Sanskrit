@@ -26,6 +26,10 @@
 - [devi-bhagavadam](./devi-bhagavadam.md)
 - [vyasa](./vyasa.md)
 
+## Brahma's Creations - Comprehensive Research
+
+- [Comprehensive List: All Beings Created by Brahma from Body Parts](./brahma-creations-comprehensive.md) - Complete research on all of Brahma's creations from the Puranas
+
 ## Mahagatha - Stories from the Puranas
 
 - [Brahma Begins Creation](./mahagatha/01.brahma_begins_creation.md)
