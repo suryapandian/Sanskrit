@@ -31,6 +31,7 @@
 - [Brahma Begins Creation](./mahagatha/01.brahma_begins_creation.md)
 - [Vishnu Kills Madhu & Kaitabha](./mahagatha/02.vishnu_kills.md)
 - [Shiva Emerges](./mahagatha/03.shiva-emerges.md)
+- [Brahma, Narada, and the Seven Rishis](./mahagatha/04.brahma-narada-fight.md)
 
 ---
 
