@@ -238,6 +238,7 @@ Attributed to Ādi Śaṅkarācārya
 श्रवणनयनजं वा मानसं वापराधम् ।
 विहितमविहितं वा सर्वमेतत्क्षमस्व
 जय जय करुणाब्धे श्रीप्रभो मन्महेश ॥
+जय जय करुणाब्धे श्री महादेव शम्भो ॥
 ```
 
 <details><summary><b>करचरणकृतं वाक्कायजं कर्मजं वा</b> — Whatever wrong through hands, feet, or actions</summary>
