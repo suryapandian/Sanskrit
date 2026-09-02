@@ -237,7 +237,6 @@ Attributed to Ādi Śaṅkarācārya
 करचरणकृतं वाक्कायजं कर्मजं वा
 श्रवणनयनजं वा मानसं वापराधम् ।
 विहितमविहितं वा सर्वमेतत्क्षमस्व
-जय जय करुणाब्धे श्रीप्रभो मन्महेश ॥
 जय जय करुणाब्धे श्री महादेव शम्भो ॥
 ```
 
@@ -272,14 +271,14 @@ Attributed to Ādi Śaṅkarācārya
 
 </details>
 
-<details><summary><b>जय जय करुणाब्धे श्रीप्रभो मन्महेश</b> — Victory to You, O Ocean of Compassion, my Lord Mahādeva</summary>
+<details><summary><b>जय जय करुणाब्धे श्री महादेव शम्भो</b> — Victory to You, O Ocean of Compassion, Mahādeva Śambho</summary>
 
 जय (jaya): victory, glory (exclamation)
 करुणा (karuṇā): compassion, mercy
 अब्ध (abdha): ocean
-श्रीप्रभो (śrī-prabho): O Lord (vocative)
-मन् (man): my, me
-महेश (maheśa): Mahādeva, the great lord (Śiva) (vocative)
+श्री (śrī): O auspicious one
+महादेव (mahādeva): Mahādeva, the great lord (Śiva) (vocative)
+शम्भो (śambho): Śambho, the peaceful one (Śiva) (vocative)
 
 </details>
 
