@@ -286,6 +286,64 @@ Attributed to Ādi Śaṅkarācārya
 
 This embodies complete surrender through repentance and acknowledgment of one's limitations.
 
+---
+
+## 🌺 Devi Aparadha Kshamapana Stotram — Prayer for Forgiveness of Offenses
+
+Attributed to Ādi Śaṅkarācārya
+
+### Opening Verse — "I Know No Mantras"
+
+```
+न मन्त्रं नो यन्त्रं तदपि च न जाने स्तुतिमहो ।
+न जाने मुद्रां न च समयविधिं न भाववेदनम् ।
+गतिर्थिरन्यः कस्य च प्रपन्नस्मीतमे ॥
+```
+
+<details><summary><b>न मन्त्रं नो यन्त्रं तदपि च न जाने स्तुतिमहो</b> — I know no mantras, no rituals, nor how to offer praise</summary>
+
+न (na): not, no
+मन्त्रम् (mantram): mantra, sacred incantation
+यन्त्रम् (yantram): yantra, sacred diagram
+तत् (tat): that
+अपि (api): also, even
+च (ca): and
+न (na): not
+जाने (jāne): I know
+स्तुति (stuti): praise, hymn
+महः (mahaḥ): great, sublime
+
+</details>
+
+<details><summary><b>न जाने मुद्रां न च समयविधिं न भाववेदनम्</b> — I know no sacred hand gestures, no ritual procedures, nor true feeling</summary>
+
+न (na): not
+जाने (jāne): I know
+मुद्राम् (mudrām): mudra, sacred hand gesture
+समय (samaya): tradition, convention
+विधि (vidhi): ritual, procedure, rule
+भाव (bhāva): emotion, feeling, devotion
+वेदनम् (vedanam): knowledge, understanding
+
+</details>
+
+<details><summary><b>गतिर्थिरन्यः कस्य च प्रपन्नस्मीतमे</b> — I have no other refuge. I surrender completely to You</summary>
+
+गति (gati): way, path, refuge, shelter
+अन्यः (anyaḥ): other, different
+कस्य (kasya): whose, what (genitive)
+प्रपन्न (prapanna): surrendered, taken refuge
+अस्मि (asmi): I am
+इत (ita): therefore, thus
+
+</details>
+
+**Translation:** 
+"I know no mantras, no sacred rituals, nor how to offer praise. I know no sacred hand gestures, no ritual procedures, nor the true feeling of devotion. I am utterly ignorant. I have no other refuge—I surrender completely to You, O Mother."
+
+**Key teaching:** This opening declares complete helplessness and ignorance, which becomes the foundation for pure surrender. The devotee abandons all reliance on external practices and seeks only the Mother's grace.
+
+---
 
 ## Christianity
 
