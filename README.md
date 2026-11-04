@@ -9,4 +9,6 @@ Website: https://suryapandian.github.io/Sanskrit/
 - [Poetries](shloka/README.md)
 - [Tamil](tamil/README.md)
 
+[← Back to Home](https://suryapandian.github.io/)
+
 🌸 If you found value in this, consider donating to any of the causes at [donateabook.org.in](https://donateabook.org.in/) 🌿
