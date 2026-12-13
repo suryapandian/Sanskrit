@@ -59,7 +59,11 @@ seo:
 
 நமை ஆட்கொண்டருளிய தேஜ னடி: He is the resplendent light who took us into His grace, O friends!
 
-கல்லைக் கனிவிக்கும் சுத்த னடி: He is the pure one who can melt a heart of stone into sweet fruit, O friends!
+வானந்த மாமலை மங்கை மகிழ் – வடி: He is the celestial bliss, the mountain's daughter, the goddess rejoicing, O friends!
+
+வாளன டிமண வாள னடி: He is the dark-colored lord dwelling in the innermost heart, O friends!
+
+கல்லைக் கனிவிக்குஞ் சுத்த னடி: He is the pure one who can melt a heart of stone into sweet fruit, O friends!
 
 முடி கங்கைக் கருளிய கர்த்த னடி: He is the Supreme Creator who granted asylum to river Ganga upon His crown, O friends!
 
@@ -71,11 +75,15 @@ seo:
 
 சிறு பிள்ளைக் கறி கொண்ட பித்த னடி: He is the wild madman who accepted the sacrifice of a young child's flesh (referencing the legend of Siruthondar Nayanar), O friends!
 
+நண்ணி நமக்கரு ளத்த னடி – மிக: He approaches us and bestows His grace abundantly, O friends!
+
+நல்லன டியெல்லாம் வல்ல னடி: He is capable of all auspicious deeds, the almighty one, O friends!
+
 
 அம்பலத் தாடல்செய் ஐய னடி: He is the Lord who performs His dance in the divine hall, O friends!
 
 அன்பர் அன்புக் கெளிதரு மெய்ய னடி: He is the Absolute Truth who is easily accessible to the sincere love of His devotees, O friends!
 
-தும்பை முடிக்கணி தூய னடி: He is the pure one adorned with the white Thumbai flower on His crown, O friends!
+தும்பை முடிக்கணி தூய னடி – சுயஞ்: He is the pure one adorned with the white Thumbai flower as a gem upon His crown, O friends!
 
-சுயஞ் ஜோதிய டிபரஞ் ஜோதியடி: He is the self-effulgent light; He is the supreme divine illumination, O friends!
+சோதிய டிபரஞ் சோதி யடி: He is the self-luminous light; He is the supreme divine illumination, O friends!
