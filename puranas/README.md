@@ -40,8 +40,8 @@
 ## Periya Puranam - Stories of the Nayanmars
 
 - [Periya Puranam](./periyapuranam/README.md)
-  - [திருநீலகண்ட நாயனார்](./periyapuranam/thiruneelakanta-nayanar.md) (Thiruneelakanta Nayanar)
-  - [இயற்பகை நாயனார்](./periyapuranam/iyarpagai-nayanar.md) (Iyarpagai Nayanar)
+  1. [திருநீலகண்ட நாயனார்](./periyapuranam/thiruneelakanta-nayanar.md) (Thiruneelakanta Nayanar)
+  2. [இயற்பகை நாயனார்](./periyapuranam/iyarpagai-nayanar.md) (Iyarpagai Nayanar)
 
 ---
 

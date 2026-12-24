@@ -12,5 +12,5 @@ seo:
 
 Stories of the 63 Nayanmars.
 
-- [திருநீலகண்ட நாயனார்](./thiruneelakanta-nayanar.md) (Thiruneelakanta Nayanar) - The Potter of Thillai
-- [இயற்பகை நாயனார்](./iyarpagai-nayanar.md) (Iyarpagai Nayanar) - The Merchant Who Never Said No
+1. [திருநீலகண்ட நாயனார்](./thiruneelakanta-nayanar.md) (Thiruneelakanta Nayanar) - The Potter of Thillai
+2. [இயற்பகை நாயனார்](./iyarpagai-nayanar.md) (Iyarpagai Nayanar) - The Merchant Who Never Said No
