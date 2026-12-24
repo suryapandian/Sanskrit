@@ -12,3 +12,4 @@ Classical Tamil devotional hymns and stotras with line-by-line translations and 
 ## Devotional Hymns
 
 - [காமம் அகற்றிய தூயன் அவன்](./kaama-akattiya-thuyan-avan.md) (Kaama Akattiya Thuyan Avan) - The Pure One Who Destroyed Lust
+- [தில்லை வாழ் அந்தணர்](./thillai-vaazh-andhanar.md) (Thillai Vaazh Andhanar) - Thiruthondar Thogai by Sundarar
