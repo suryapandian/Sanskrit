@@ -37,6 +37,12 @@
 - [Shiva Emerges](./mahagatha/03.shiva-emerges.md)
 - [Brahma, Narada, and the Seven Rishis](./mahagatha/04.brahma-narada-fight.md)
 
+## Periya Puranam - Stories of the Nayanmars
+
+- [Periya Puranam](./periyapuranam/README.md)
+  - [திருநீலகண்ட நாயனார்](./periyapuranam/thiruneelakanta-nayanar.md) (Thiruneelakanta Nayanar)
+  - [இயற்பகை நாயனார்](./periyapuranam/iyarpagai-nayanar.md) (Iyarpagai Nayanar)
+
 ---
 
 **Source:** [GitHub Repository](https://github.com/suryapandian/-)
