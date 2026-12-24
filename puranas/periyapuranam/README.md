@@ -14,3 +14,6 @@ Stories of the 63 Nayanmars.
 
 1. [திருநீலகண்ட நாயனார்](./thiruneelakanta-nayanar.md) (Thiruneelakanta Nayanar) - The Potter of Thillai
 2. [இயற்பகை நாயனார்](./iyarpagai-nayanar.md) (Iyarpagai Nayanar) - The Merchant Who Never Said No
+3. [இளையான்குடி மாறன் நாயனார்](./ilaiyankudi-maranar-nayanar.md) (Ilaiyankudi Maranar Nayanar) - The Farmer Who Fed the Devotee
+4. [மெய்ப்பொருள் நாயனார்](./meipporul-nayanar.md) (Meipporul Nayanar) - The King Who Honoured the Shiva Disguise
+5. [விறன்மிண்ட நாயனார்](./viranminda-nayanar.md) (Viranminda Nayanar) - The Devotee Behind the Thiruthondar Thogai

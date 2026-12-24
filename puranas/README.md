@@ -42,6 +42,9 @@
 - [Periya Puranam](./periyapuranam/README.md)
   1. [திருநீலகண்ட நாயனார்](./periyapuranam/thiruneelakanta-nayanar.md) (Thiruneelakanta Nayanar)
   2. [இயற்பகை நாயனார்](./periyapuranam/iyarpagai-nayanar.md) (Iyarpagai Nayanar)
+  3. [இளையான்குடி மாறன் நாயனார்](./periyapuranam/ilaiyankudi-maranar-nayanar.md) (Ilaiyankudi Maranar Nayanar)
+  4. [மெய்ப்பொருள் நாயனார்](./periyapuranam/meipporul-nayanar.md) (Meipporul Nayanar)
+  5. [விறன்மிண்ட நாயனார்](./periyapuranam/viranminda-nayanar.md) (Viranminda Nayanar)
 
 ---
 
