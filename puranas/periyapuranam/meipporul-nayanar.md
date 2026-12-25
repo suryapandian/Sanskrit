@@ -53,3 +53,8 @@ According to Sekkizhar's 12th-century Periya Puranam, the focus after the stabbi
 ## தில்லை வாழ் அந்தணர் பாடலில்
 
 [தில்லை வாழ் அந்தணர்](../../tamil/thillai-vaazh-andhanar.md) பாடலின் முதல் பாடலில் "வெல்லுமா மிக வல்ல மெய்ப்பொருளுக்கு அடியேன்" என்று இவர் `[4]` என்ற எண்ணுடன் குறிக்கப்பட்டிருக்கிறார்.
+
+---
+
+<!-- story-nav -->
+[← Previous: இளையான்குடி மாறன் நாயனார்](./ilaiyankudi-maranar-nayanar.md) | [Index](./README.md) | [Next: விறன்மிண்ட நாயனார் →](./viranminda-nayanar.md)

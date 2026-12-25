@@ -32,3 +32,8 @@ seo:
 ## தில்லை வாழ் அந்தணர் பாடலில்
 
 [தில்லை வாழ் அந்தணர்](../../tamil/thillai-vaazh-andhanar.md) பாடலின் முதல் பாடலில் "இல்லையே என்னாத இயற்பகைக்கும் அடியேன்" என்று இவர் `[2]` என்ற எண்ணுடன் குறிக்கப்பட்டிருக்கிறார்.
+
+---
+
+<!-- story-nav -->
+[← Previous: திருநீலகண்ட நாயனார்](./thiruneelakanta-nayanar.md) | [Index](./README.md) | [Next: இளையான்குடி மாறன் நாயனார் →](./ilaiyankudi-maranar-nayanar.md)

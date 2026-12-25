@@ -17,3 +17,6 @@ Stories of the 63 Nayanmars.
 3. [இளையான்குடி மாறன் நாயனார்](./ilaiyankudi-maranar-nayanar.md) (Ilaiyankudi Maranar Nayanar) - The Farmer Who Fed the Devotee
 4. [மெய்ப்பொருள் நாயனார்](./meipporul-nayanar.md) (Meipporul Nayanar) - The King Who Honoured the Shiva Disguise
 5. [விறன்மிண்ட நாயனார்](./viranminda-nayanar.md) (Viranminda Nayanar) - The Devotee Behind the Thiruthondar Thogai
+6. [அமர்நீதி நாயனார்](./amarneedhi-nayanar.md) (Amarneedhi Nayanar) - The Merchant Who Weighed Everything
+7. [எறிபத்த நாயனார்](./eripatha-nayanar.md) (Eripatha Nayanar) - The Devotee Who Struck Down the Elephant
+8. [ஏனாதிநாத நாயனார்](./enadinatha-nayanar.md) (Enadinatha Nayanar) - The Swordsman Who Laid Down His Sword

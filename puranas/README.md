@@ -45,6 +45,9 @@
   3. [இளையான்குடி மாறன் நாயனார்](./periyapuranam/ilaiyankudi-maranar-nayanar.md) (Ilaiyankudi Maranar Nayanar)
   4. [மெய்ப்பொருள் நாயனார்](./periyapuranam/meipporul-nayanar.md) (Meipporul Nayanar)
   5. [விறன்மிண்ட நாயனார்](./periyapuranam/viranminda-nayanar.md) (Viranminda Nayanar)
+  6. [அமர்நீதி நாயனார்](./periyapuranam/amarneedhi-nayanar.md) (Amarneedhi Nayanar)
+  7. [எறிபத்த நாயனார்](./periyapuranam/eripatha-nayanar.md) (Eripatha Nayanar)
+  8. [ஏனாதிநாத நாயனார்](./periyapuranam/enadinatha-nayanar.md) (Enadinatha Nayanar)
 
 ---
 
